@@ -1,0 +1,6 @@
+{
+  "name": "StarlingForge",
+  "description": "Motor de conversión y recompilación de mods de Minecraft Java y Bedrock a paquetes .hmod para Minecraft Starling en Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

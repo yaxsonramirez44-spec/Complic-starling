@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">StarlingForge</string>
+    <string name="nav_converter">Conversor</string>
+    <string name="nav_templates">Código</string>
+    <string name="nav_builds">Compilados</string>
+    <string name="nav_docs">Starling Docs</string>
+    <string name="cd_hero_banner">Ilustración del motor de conversión de mods hacia Minecraft Starling</string>
+    <string name="cd_import_mod">Importar archivo de mod Java o Bedrock</string>
+    <string name="cd_compile_mod">Recompilar mod a formato .hmod</string>
+    <string name="cd_export_hmod">Exportar paquete .hmod compilado</string>
+    <string name="cd_share_hmod">Compartir paquete .hmod</string>
+    <string name="cd_delete_build">Eliminar compilación guardada</string>
+    <string name="cd_copy_code">Copiar código al portapapeles</string>
+    <string name="cd_apply_template">Cargar plantilla predeterminada en el motor</string>
+</resources>
